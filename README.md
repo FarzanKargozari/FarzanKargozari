@@ -16,7 +16,7 @@ I build software that is **tested, deployed and measured honestly**: machine-lea
 
 | Project | What it shows |
 |---|---|
-| [**StreamWatch**](https://github.com/FarzanKargozari/streamwatch-testing-ci) | A FastAPI service with a full test strategy: 147 automated tests, 100% coverage, property-based (Hypothesis), contract (Schemathesis), browser (Playwright) and load tests (Locust) with pass/fail limits. CI runs 10 jobs, including a crash test on SQLite and PostgreSQL. The tests found and fixed 5 real defects. |
+| [**StreamWatch**](https://github.com/FarzanKargozari/streamwatch-testing-ci) | Camera network monitoring from API to analytics. A FastAPI service stores telemetry in PostgreSQL, an hourly Dagster pipeline loads it into Snowflake for a Streamlit dashboard, and Prometheus and Grafana show live metrics and alerts. 156 automated tests with 100% coverage, including contract, browser and load tests, and a crash test on SQLite and PostgreSQL. |
 | [**GraphRAG Fault Tree Analysis**](https://github.com/FarzanKargozari/graphrag-fault-tree-analysis) | Graph RAG for industrial fault diagnosis. A hierarchical reranker raised Recall@1 from 0.52 to 0.81; generation is evaluated with RAGAS. LangGraph, Qdrant, React (TypeScript), Docker. |
 | [**MELD Emotion Recognition**](https://github.com/FarzanKargozari/meld-emotion-recognition) | Emotion recognition in conversation with leakage-safe evaluation, three-seed results and confidence intervals. Macro-F1 from 0.383 to 0.470. Served with FastAPI. |
 | [**AIDE Real-Time Latency**](https://github.com/FarzanKargozari/AIDE-Real-Time-Latency) | Multimodal driver monitoring in PyTorch: four models (emotion, driver action, traffic, vehicle action) fused into driving recommendations. Includes a paper and poster. |
@@ -26,5 +26,5 @@ I build software that is **tested, deployed and measured honestly**: machine-lea
 - **Languages:** Python, TypeScript, SQL, Bash
 - **ML:** PyTorch, scikit-learn, Hugging Face Transformers, LangGraph, RAGAS, cleanlab
 - **Testing:** pytest, Hypothesis, Schemathesis, Playwright, Locust
-- **Backend & data:** FastAPI, PostgreSQL, SQLite, Qdrant
-- **DevOps:** Docker, GitHub Actions, Trivy, pip-audit, Dependabot
+- **Backend & data:** FastAPI, PostgreSQL, SQLite, Qdrant, Snowflake, Dagster, Streamlit
+- **DevOps:** Docker, GitHub Actions, Trivy, pip-audit, Dependabot, Prometheus, Grafana
